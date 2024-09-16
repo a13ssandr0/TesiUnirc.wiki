@@ -21,25 +21,31 @@ Per l'installazione su Windows scaricare l'installer da https://mirror.ctan.org/
 
 L'installer è firmato con una chiave non registrata in Windows, di conseguenza SmartScreen visualizzerà un avviso,
 l'installer è completamente sicuro ed è possibile ignorare questo avviso.
+
 ![](https://github.com/a13ssandr0/TesiUnirc/blob/main/images/texlive/win/1_smart_screen.png)
 
 Cliccare "Ulteriori informazioni" per mostrare il pulsante "Esegui comunque" e cliccarlo.
+
 ![](https://github.com/a13ssandr0/TesiUnirc/blob/main/images/texlive/win/2_smart_screen_2.png)
 
 Nella prima schermata dell'installer scegliere "Install", poi premere "Next" e infine "Install".
+
 ![](https://github.com/a13ssandr0/TesiUnirc/blob/main/images/texlive/win/3_install_mode.png)
 ![](https://github.com/a13ssandr0/TesiUnirc/blob/main/images/texlive/win/4_start_installer.png)
 
 Nella schermata che si apre scegliere il mirror italiano dal menu a tendina.
+
 ![](https://github.com/a13ssandr0/TesiUnirc/blob/main/images/texlive/win/6_mirror_select.png)
 
 Dal momento che si userà solo Visual Studio Code per la scrittura, è possibile escludere TeXworks dall'installazione.
 Utenti più esperti possono usare le opzioni avanzate per selezionare manualmente i pacchetti da installare
 e velocizzare l'installazione. Questa parte non è attualmente oggetto della documentazione e viene lasciata
 come triviale esercizio per il lettore.
+
 ![](https://github.com/a13ssandr0/TesiUnirc/blob/main/images/texlive/win/7_configurator.png)
 
 L'installazione di tutti i pacchetti può richiedere anche due ore, è possibile continuare a seguire i passaggi successivi di questa guida.
+
 ![](https://github.com/a13ssandr0/TesiUnirc/blob/main/images/texlive/win/8_download_packages.png)
 ![](https://github.com/a13ssandr0/TesiUnirc/blob/main/images/texlive/win/9_end_screen.png)
 
