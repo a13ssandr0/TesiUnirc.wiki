@@ -1,6 +1,5 @@
 ## AVVISO: La wiki è ancora in costruzione, per la guida completa seguire [questa guida](https://github.com/a13ssandr0/TesiUnirc/blob/main/book.pdf)
 
-# Home
 Il presente lavoro intende essere un modello di tesi del Dipartimento DICEAM 
 (per l'esempio è stato usato il corso di Ingegneria Industriale).
 
