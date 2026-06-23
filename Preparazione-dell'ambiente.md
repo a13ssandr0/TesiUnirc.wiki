@@ -20,7 +20,7 @@ Nella prima schermata dell'installer scegliere "Install", poi premere "Next" e i
 
 Nella schermata che si apre scegliere il mirror italiano dal menu a tendina.
 
-<img src="images/texlive/win/6_mirror_select.png" width=400>
+<img src="images/texlive/win/6_mirror_select.png" width=600>
 
 Dal momento che si userà solo Visual Studio Code per la scrittura, è possibile escludere TeXworks dall'installazione.
 Utenti più esperti possono usare le opzioni avanzate per selezionare manualmente i pacchetti da installare
@@ -49,36 +49,36 @@ L'installazione su MacOS richiede circa dieci minuti.
 Il programma di installazione presenta:
 1. una pagina di benvenuto
 
-    <img src="images/texlive/mac/1_introduzione.png" width=400>
+    <img src="images/texlive/mac/1_introduzione.png" width=600>
 
 2. una pagina ReadMe con ulteriori informazioni
 
-    <img src="images/texlive/mac/2_leggimi.png" width=400>
+    <img src="images/texlive/mac/2_leggimi.png" width=600>
 
 3. una pagina di licenza software
 
-    <img src="images/texlive/mac/3_licenza.png" width=400>
+    <img src="images/texlive/mac/3_licenza.png" width=600>
 
 4. una finestra di dialogo per accettare la licenza
 
-    <img src="images/texlive/mac/4_accettazione_licenza.png" width=400>
+    <img src="images/texlive/mac/4_accettazione_licenza.png" width=600>
 
 5. una pagina di conferma della posizione di installazione
 
-    <img src="images/texlive/mac/5_destinazione.png" width=400>
+    <img src="images/texlive/mac/5_destinazione.png" width=600>
 
 6. una pagina con il progresso dell'installazione (confermare autenticandosi)
 
-    <img src="images/texlive/mac/6_installazione.png" width=400>
+    <img src="images/texlive/mac/6_installazione.png" width=600>
 
 7. una pagina finale
 
-    <img src="images/texlive/mac/7_fine_installazione.png" width=400>
+    <img src="images/texlive/mac/7_fine_installazione.png" width=600>
 
 Al termine dell'installazione una finestra di dialogo chiede se si vuole eliminare l'installer,
 spostarlo nel cestino per risparmiare spazio su disco.
 
-<img src="images/texlive/mac/8_eliminazione_installer.png" width=400>
+<img src="images/texlive/mac/8_eliminazione_installer.png" width=600>
 
 ### Risoluzione dei problemi
 #### ENOENT
@@ -141,6 +141,6 @@ la schermata presentata sarà simile a questa.
 Cliccare su <img src="images/vscode/estensioni_icona.png" width=25>
 per aprire il menu delle estensioni.
 
-<img src="images/vscode/vscode_latex_workshop.png" width=400>
+<img src="images/vscode/vscode_latex_workshop.png" width=600>
 
 Nella barra di ricerca cercare Latex Workshop e premere su installa per avviare l'installazione.
