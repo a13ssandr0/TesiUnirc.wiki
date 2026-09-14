@@ -112,9 +112,8 @@ MacTeX scrive un collegamento simbolico /Library/TeX/texbin che punta alla direc
 Per voi uomini e donne temerari che non avete paura di usare un terminale, 
 propongo i comandi per l'installazione su distribuzioni Debian-based:
 ```bash
-sudo apt install texlive-science texlive-latex-extra latexmk \
-    texlive-extra-utils texlive-publishers texlive-science texlive-xetex \
-    texlive-lang-italian texlive-lang-english
+sudo apt install texlive-science texlive-latex-extra latexmk texlive-extra-utils \
+    texlive-publishers texlive-science texlive-xetex texlive-lang-italian texlive-lang-english
 ```
 
 # Visual Studio Code
